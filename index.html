@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Actividad Sumatoria</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; text-align: center; }
+        #salida { background: #f4f4f4; padding: 15px; border-radius: 8px; margin-top: 10px; min-height: 50px; }
+        button { padding: 10px 20px; font-size: 16px; cursor: pointer; background: #007bff; color: white; border: none; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <h2>Ejercicio: Sumatoria</h2>
+    <p>Base aleatoria generada al cargar la página.</p>
+    
+    <button id="btnSumar">Sumar</button>
+    
+    <div id="salida">
+        </div>
+    
+    <h1>Ejercicio: Cronómetro</h1>
+    
+    <div id="pantalla-reloj" style="
+    background-color: #fdfdfd; 
+    color: rgb(33, 33, 33); 
+    font-family: 'Courier New', Courier, monospace; 
+    font-size: 48px; 
+    padding: 20px; 
+    border-radius: 10px; 
+    display: inline-block;
+    border: 4px solid #444;
+    ">00:00</div>
+    <br>
+    <br>
+
+    <div class="controles">
+        <button id="btnVer">MOSTRAR TIEMPO</button>
+        <button id="btnReset">REINICIAR</button>
+    </div>
+
+    <div id="log-consola">
+        <p>> Esperando interacción...</p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
